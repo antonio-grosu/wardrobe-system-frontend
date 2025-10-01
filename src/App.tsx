@@ -9,12 +9,15 @@ function App() {
 
   const registerWardrobeNumber = async () => {
     if (numberOfWardrobe !== null) return;
-    const response = await fetch("http://localhost:3000/api/wardrobe", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-    });
+    const response = await fetch(
+      "https://party-wardrobe-api-6f71b0df9068.herokuapp.com/api/wardrobe",
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+      }
+    );
 
     if (response.ok && response.status === 201) {
       const data: {
